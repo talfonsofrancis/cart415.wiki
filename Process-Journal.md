@@ -1,1 +1,4 @@
-Process Journal
+# Process Journal
+
+**Lighting and Camera prototype**
+* My initial goal to build a disco ball has failed.  Could maybe try and continue but tbh disco balls have lost my attention, and i'm starting to think I could come up with a better intervention that doesn't involve trying to build a completely separate object.. augmenting the elements that are already in TANKS! will be good enough.  I am having trouble conceptualizing an intervention by the way of lighting and camera.  This kind of block is unusual for me, but I'm pretty sure it's because I rarely work with games, and am intimidated.  Because of this I'm going to start with the first thing that comes to mind (in relation to camera angles and lighting) which is the short films of Maya Deren.  
