@@ -13,3 +13,5 @@ Continuing to explore visual tropes of black and white cinema within TANKS! in u
 _1/29/2018_
 
 Slow going.  I think I've gotten the lighting to a nice state.  Am still trying to integrate camera cuts into the game.  I think having the camera cut to a close up while the tank is firing would enhance the cinematic imitation, or at least like, incite some ambiguous emotional response.  (cutting close to the action right).  For now I'm going to continue working on the sound, I'd like it to compliment the lighting intervention.  I'm gonna start by wiping the unnecessary sounds to create a more sparse soundscape.  (getting rid of the music, charging sound).  Will maybe try and alter the sound samples to something a little more subtle.
+
+- have second camera target 2 tanks when they shoot at each other (just get rid of third tank))
