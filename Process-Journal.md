@@ -56,7 +56,6 @@ Feb 12th
 
 OBJECT
 3D objects notes
-
 –	want to rework an old processing game I made in 2014 where the objective was to take photos of cops commiting dirty cop acts.
 –	Use of AI tanks, chasing patroling
 –	commbine other aspects of game like soundscape, lighting.  Lets start with lighting and the tanks.  Want to create more of a city scape.
@@ -75,9 +74,13 @@ Refrences:
 
 player seems small chased by massive cop tanks.  I like how the concept of shooting is recontextualized as a camera.  the idea of taking action is (vaguely) recontextualized as something that is stationary, reserved.  
 
-Sound in game.  Decided to use audio cues to add clarification to the game.  Combing through police audio is a very depressing and sickening activity.  Looking at 
-
-Anecdote:
-On March 23 I saw 6 cops arrest one black man on mont-royal outside the SAQ.  I stayed and watched a hoard of people recording the scene with their phones.  I asked a few people what was going on but no one knew and he man getting arrested didn't know either, he repeatedly asked the cops why they were arresting him very loudly.  It's the only information I could understand, and really distressing to hear.  Later that night at a punk show one of the bands had a large banner that read "There can be no peace n a world they rule with violence."  Thinking on this type of activism(?) I really wonder how this game will sit in a larger 
-  
 Desc. in Snap! You’re Caught you are given the choice to be active or passive.  The game explores the idea of power through technology and documentation.  While there is no specific prompt or goal to the game, the player is able to tank photos, “shooting” the environment.  Armed with a camera, the player is given the opportunity to disrupt the scene.
+
+Sound in game.  Decided to use audio cues to add clarification to the game.  Combing through police audio is a very depressing and sickening activity.  I really really startlingly realized that I cannot use preexisting audio of police harassing an individual.  Doing so would destroy the original context, and turn it into something like entertainment, which is basically just an evil thing to do, and also tasteless.  Still, listening to the clips of police violence was least research (unpleasant, cringey research).  I decided that I'm going to use a text to voice simulator to create the audio dialog.*
+
+* finished game only has one audio cue "Stop, Back up" after a photo is taken
+
+**Anecdote:**
+On March 23 I saw 6 cops arrest one black man on mont-royal outside the SAQ.  I stayed and watched a hoard of people recording the scene with their phones.  I asked a few people what was going on but no one knew and he man getting arrested didn't know either, he repeatedly asked the cops why they were arresting him very loudly.  It's the only information I could understand, and really distressing to hear.  Later that night at a punk show one of the bands had a large banner that read "There can be no peace n a world they rule with violence."  Thinking on this type of activism(?) I really wonder how this game will sit in a larger pool of what I feel like describing as "lazy activism."  Or maybe it isn't lazy?  I'm unsure of what a project like this game or a banner at a punk show actually contributes to anti-police violence. Likely very little.  Or any art in general actually.  Unless someone in parliament happens to stumble upon this janky game or an illegal show venue in montreal, these pieces will likely do nothing except confirm what people who see them already know.  
+
+But I guess the message of my game isn't actually meant to convert anyone into a cop-hating anarchist, it's meant to serve as a simulation of action or protest.  And taking photos is a form of protest and protection.  Acting this out with a mouse and space bar?  Dumb possible.  But clicking a fake camera and seeing an immediate reaction (the cop tanks freezing/stopping) is at best a pipe dream parable of reality.
