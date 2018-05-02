@@ -1,6 +1,6 @@
-# Process Journal
+## # Process Journal
 
-**Lighting and Camera prototype**
+### **Lighting and Camera prototype**
 
 _1/19/2018_
 
@@ -22,7 +22,7 @@ For the first prototype, I started by looking at old experimental and surreal bl
 
 Continuing from the first prototype, Tanks of the Afternoon adopts the characteristics of an old black and white film. The camera moves around the scene in a steady slow pan, allowing for a cinematic view of the game area, as if it were a scene in a movie. At the same time, there is no playable character in the game, adding to the sense of voyeurism and observational quality of the game. The user us more of an observer rather than a player. Throughout the gameplay the shadows slowly grow shorter and longer, rooting the game in a dawn-dusk time frame, and although one tank will eventually kill the other, no tanks will respawn, leaving the “winning” tank to forever wander around alone.
 
-**SOUND**
+### SOUND
 Feb 5th
 Start of sound project
 Would like to incorporate the idea of radio, radio transmission and signal into game.  Integrate it into gameplay? maybe.  
