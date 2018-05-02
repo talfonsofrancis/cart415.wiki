@@ -16,13 +16,14 @@ Slow going.  I think I've gotten the lighting to a nice state.  Am still trying 
 
 - have second camera target 2 tanks when they shoot at each other (just get rid of third tank))
 Slow going. I think I've gotten the lighting to a nice state. Am still trying to integrate camera cuts into the game. I think having the camera cut to a close up while the tank is firing would enhance the cinematic imitation, or at least like, incite some ambiguous emotional response. (cutting close to the action right). For now I'm going to continue working on the sound, I'd like it to compliment the lighting intervention. I'm gonna start by wiping the unnecessary sounds to create a more sparse soundscape. (getting rid of the music, charging sound). Will maybe try and alter the sound samples to something a little more subtle.
+
 •	have second camera target 2 tanks when they shoot at each other (just get rid of third tank))
 For the first prototype, I started by looking at old experimental and surreal black and white films (Maya Deren, Ingmar Bergman) mainly because lighting is an unavoidably central component in black and white media. This prototype features augmentations that evoke a more cinematic look and prioritize atmosphere over gameplay. Shadows are long and pronounced, the camera pans slowly so that the viewer can absorb all the details of the scene (not a lot of detail... but more that can be seen with the steady pan). Lights flicker mimicking the aged quality of film. For the lighting and camera intervention, I plan to keep experimenting and push the film like, dreamy aspect.
+
 Continuing from the first prototype, Tanks of the Afternoon adopts the characteristics of an old black and white film. The camera moves around the scene in a steady slow pan, allowing for a cinematic view of the game area, as if it were a scene in a movie. At the same time, there is no playable character in the game, adding to the sense of voyeurism and observational quality of the game. The user us more of an observer rather than a player. Throughout the gameplay the shadows slowly grow shorter and longer, rooting the game in a dawn-dusk time frame, and although one tank will eventually kill the other, no tanks will respawn, leaving the “winning” tank to forever wander around alone.
 
-SOUND
+**SOUND**
 Feb 5th
-
 Start of sound project
 Would like to incorporate the idea of radio, radio transmission and signal into game.  Integrate it into gameplay? maybe.  
 
@@ -66,12 +67,17 @@ Tasks:
 –	alter pllayer tanks shooting to imitate a camera tanking photos. (probably gonna have to make a game object that flashes? Worth making an object? Or maybe a really large light that flashes when tank shoots
 –	work on soundscape, cop car seirins, possible other city soundscape?
 –	Maybe add other tanks, prey tanks? Random tanks rolling around? And points only accumulate when player tank shoots a photo of the cop tanks.
-Refrences:
 
+Refrences:
 1)	old processing game I made in 2014.  The objective of the game was to take photos of cops commining dirty cop acts.  The player's objective was to click on the cops to gain points.  The game was only a small prototype, and didn't reach the full potential I wish it could've filled.
 2)	Keywords:  Power dynamics, scale,
 3)	PAC MAN: being chased?  Slenderman? Limited POV.  Silent Hill? Vision is obscured, creates unknown space.
 
-player seems small chased by massive cop tanks
+player seems small chased by massive cop tanks.  I like how the concept of shooting is recontextualized as a camera.  the idea of taking action is (vaguely) recontextualized as something that is stationary, reserved.  
 
-in Snap! You’re Caught you are given the choice to be active or passive.  The game explors the idea of power through technology and documentation.  While there is no specific prompt or goal to the game, the player is able to tank photos, “shooting” the environment.  Armed with a camera, the player is given the opportunity to disrupt the scene.
+Sound in game.  Decided to use audio cues to add clarification to the game.  Combing through police audio is a very depressing and sickening activity.  Looking at
+
+March 23
+Today I saw 6 cops arrest one black man on mont-royal outside the SAQ.  I stayed and watched a hoard of people recording the scene with their phones.  I asked a few people what was going on but no one knew and he man getting arrested didn't know either, he repeatedly asked the cops why they were arresting him very loudly.  It's the only information I could understand, and really distressing to hear.  Later on I went to a punk show and one band had a large banner that read "There can be no peace n a world they rule with violence."  Thinking on this type of activism(?) I really wonder how this game will sit in 
+  
+Desc. in Snap! You’re Caught you are given the choice to be active or passive.  The game explores the idea of power through technology and documentation.  While there is no specific prompt or goal to the game, the player is able to tank photos, “shooting” the environment.  Armed with a camera, the player is given the opportunity to disrupt the scene.
