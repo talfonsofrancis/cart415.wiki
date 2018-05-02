@@ -75,9 +75,9 @@ Refrences:
 
 player seems small chased by massive cop tanks.  I like how the concept of shooting is recontextualized as a camera.  the idea of taking action is (vaguely) recontextualized as something that is stationary, reserved.  
 
-Sound in game.  Decided to use audio cues to add clarification to the game.  Combing through police audio is a very depressing and sickening activity.  Looking at
+Sound in game.  Decided to use audio cues to add clarification to the game.  Combing through police audio is a very depressing and sickening activity.  Looking at 
 
-March 23
-Today I saw 6 cops arrest one black man on mont-royal outside the SAQ.  I stayed and watched a hoard of people recording the scene with their phones.  I asked a few people what was going on but no one knew and he man getting arrested didn't know either, he repeatedly asked the cops why they were arresting him very loudly.  It's the only information I could understand, and really distressing to hear.  Later on I went to a punk show and one band had a large banner that read "There can be no peace n a world they rule with violence."  Thinking on this type of activism(?) I really wonder how this game will sit in 
+Anecdote:
+On March 23 I saw 6 cops arrest one black man on mont-royal outside the SAQ.  I stayed and watched a hoard of people recording the scene with their phones.  I asked a few people what was going on but no one knew and he man getting arrested didn't know either, he repeatedly asked the cops why they were arresting him very loudly.  It's the only information I could understand, and really distressing to hear.  Later that night at a punk show one of the bands had a large banner that read "There can be no peace n a world they rule with violence."  Thinking on this type of activism(?) I really wonder how this game will sit in a larger 
   
 Desc. in Snap! You’re Caught you are given the choice to be active or passive.  The game explores the idea of power through technology and documentation.  While there is no specific prompt or goal to the game, the player is able to tank photos, “shooting” the environment.  Armed with a camera, the player is given the opportunity to disrupt the scene.
