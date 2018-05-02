@@ -1,4 +1,4 @@
-## # Process Journal
+## Process Journal
 
 ### **Lighting and Camera prototype**
 
