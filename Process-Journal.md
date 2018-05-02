@@ -1,5 +1,3 @@
-## Process Journal
-
 ### **Lighting and Camera prototype**
 
 _1/19/2018_
